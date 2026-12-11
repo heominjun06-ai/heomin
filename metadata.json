@@ -1,0 +1,6 @@
+{
+  "name": "훅랩 HookLab",
+  "description": "첫 3초 훅 설계부터 호흡 리듬 분석, 발행 캘린더와 피드백까지 한 번에 완성하는 크리에이터 라이팅 스튜디오",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
